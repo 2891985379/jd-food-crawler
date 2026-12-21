@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.venv/
+.idea/
+.vscode/
+
+data/detail_images/
+data/images/
+data/raw/
+data/_bench*/
+data/ocr_detail_work*/

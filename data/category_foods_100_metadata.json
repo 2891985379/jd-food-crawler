@@ -1,0 +1,33 @@
+{
+  "seed": 20261220,
+  "limit_per_category": 100,
+  "resume": true,
+  "preexisting_records": 389,
+  "discarded_on_resume": 11,
+  "candidate_pools": {
+    "方便面": 108,
+    "饼干": 81,
+    "坚果": 49,
+    "零食": 71
+  },
+  "attempted_by_category": {
+    "方便面": 99,
+    "饼干": 0,
+    "坚果": 0,
+    "零食": 16
+  },
+  "failures": [
+    {
+      "category": "方便面",
+      "sku_id": "100238816745",
+      "error": "JD risk verification page returned"
+    },
+    {
+      "category": "方便面",
+      "sku_id": "100068419240",
+      "error": "JD risk verification page returned"
+    }
+  ],
+  "mismatches": [],
+  "loaded_records": 400
+}
